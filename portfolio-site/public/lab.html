@@ -8,30 +8,32 @@
 <meta property="og:title" content="AI projects lab">
 <meta property="og:description" content="Seven working AI and data tools: support inbox, contract reader, sales investigator, data quality, data model, ETL builder and news to post.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#1a0f1f">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231a0f1f'/%3E%3Cpath d='M6 11h7M6 16h12M6 21h20' stroke='%23ff8fa3' stroke-width='3'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#050818">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23050818'/%3E%3Cpath d='M6 11h7M6 16h12M6 21h20' stroke='%233fe6ff' stroke-width='3'/%3E%3C/svg%3E">
 <style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#1a0f1f;--up:#261830;--in:#120a16;--ink:#fff;--mute:#c9bcd6;--line:#463353;--rose:#ff8fa3;--dusk:#8f7aa8}
+@font-face{font-family:"Chakra Petch";font-weight:300 500;font-display:swap;src:url(/fonts/chakra-petch-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Chakra Petch";font-weight:600 700;font-display:swap;src:url(/fonts/chakra-petch-latin-600-normal.woff2) format("woff2")}
+:root{color-scheme:dark;--bg:#050818;--up:#0a0f2c;--in:#060a20;--ink:#fff;--mute:#b4bfe8;--line:#252f66;--rose:#3fe6ff;--dusk:#8f80ff}
 *{box-sizing:border-box;min-width:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
 .band{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .in{max-width:1240px;margin:auto}
 h1,h2,h3,p{margin:0}
-h1,h2{font-family:"Inter Tight",Inter,sans-serif;font-weight:300;letter-spacing:-.025em;line-height:1.05}
+h1,h2{font-family:"Chakra Petch",Inter,sans-serif;font-weight:300;letter-spacing:-.015em;line-height:1.05}
 h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(28px,3.6vw,40px)}
 h3{font-size:17px;font-weight:600}
 p,.mute{color:var(--mute)}p{max-width:68ch}
 small,.small{font-size:14px;color:var(--mute)}
 a{color:var(--rose)}
-header{padding-block:24px 0}
+header{padding-block:24px 0;background:radial-gradient(70vw 340px at 82% 0%,#2a35c090,#2a35c000)}
 header .back{display:inline-block;line-height:44px}
 #ai{margin:10px 0 24px}
 button,select,input[type=text]{font:500 16px Inter,system-ui,sans-serif;min-height:44px;color:inherit;border-radius:8px}
 button{cursor:pointer;background:none;border:1px solid var(--dusk);padding:8px 16px}
 button:hover{border-color:var(--rose)}
-button.go{background:var(--rose);border-color:var(--rose);color:#1a0f1f;font-weight:600}
+button.go{background:var(--rose);border-color:var(--rose);color:#050818;font-weight:600}
 button:disabled{opacity:.5;cursor:default}
 select,input[type=text],textarea{background:var(--in);border:1px solid var(--dusk);padding:8px 12px;width:100%}
 textarea{font:15px/1.55 Inter,system-ui,sans-serif;color:inherit;border-radius:8px;min-height:240px;resize:vertical;font-size:16px}
@@ -40,12 +42,12 @@ input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--rose)}
 .tabs{display:flex;gap:4px 26px;overflow-x:auto;border-bottom:1px solid var(--line)}
 .tabs button{flex:none;border:0;border-bottom:3px solid transparent;border-radius:0;padding:10px 0;color:var(--mute)}
 .tabs [aria-selected=true]{color:#fff;border-color:var(--rose)}
-main{background:var(--up);padding-block:clamp(28px,4vw,56px) clamp(48px,6vw,88px)}
+main{background:linear-gradient(#0c1338,#070b22);padding-block:clamp(28px,4vw,56px) clamp(48px,6vw,88px)}
 .intro p{margin:12px 0 28px}.intro p b{color:#fff;font-weight:600}
 .file{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border:1px solid var(--dusk);border-radius:8px;color:#fff;font-weight:500;font-size:16px;cursor:pointer}.file:hover{border-color:var(--rose)}.file input{position:absolute;opacity:0;width:1px;height:1px}.file:focus-within{outline:2px solid var(--rose);outline-offset:2px}
 .kv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.kv b{display:block;font-size:18px;font-weight:600}
 .bar{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,5fr) minmax(0,3fr);gap:10px;align-items:center;font-size:14px;padding:5px 0;font-variant-numeric:tabular-nums}.bar i{display:block;height:12px;border-radius:3px;background:var(--dusk)}.bar.top i{background:var(--rose)}.bar>:last-child{text-align:right}
-.find{padding:12px 0;border-top:1px solid var(--line)}.find.no b{color:var(--rose)}.find p{margin-top:3px;color:#eadff2;font-size:15px}
+.find{padding:12px 0;border-top:1px solid var(--line)}.find.no b{color:var(--rose)}.find p{margin-top:3px;color:#dfe6ff;font-size:15px}
 .g{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px clamp(24px,3vw,44px);align-items:start}
 .stack{display:grid;gap:16px}
 .box{background:var(--in);border:1px solid var(--line);border-radius:12px;padding:clamp(14px,1.8vw,22px)}
@@ -56,28 +58,28 @@ label{display:block;font-size:14px;color:var(--mute)}
 label select{margin-top:4px;color:#fff}
 .chip{font-size:14px;padding:6px 14px;text-align:left}
 .prov{display:grid;grid-template-columns:minmax(0,1fr) minmax(128px,170px);gap:10px;align-items:center;padding:12px 0 12px 12px;border-top:1px solid var(--line);border-left:3px solid transparent}
-.prov.hit{border-left-color:var(--rose);background:#ff8fa31c}
+.prov.hit{border-left-color:var(--rose);background:#3fe6ff1c}
 .ans{white-space:pre-wrap;min-height:3.2em;overflow-wrap:anywhere}
 .nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-.nums b{display:block;font:300 clamp(24px,3vw,34px)/1.1 "Inter Tight",Inter,sans-serif}
+.nums b{display:block;font:300 clamp(24px,3vw,34px)/1.1 "Chakra Petch",Inter,sans-serif}
 ol.log{max-height:440px;overflow-y:auto;list-style:none;margin:10px 0 0;padding:0;font-size:15px}
 .log li{display:grid;grid-template-columns:70px minmax(0,1fr);gap:10px;padding:7px 0;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
 .log li>:first-child{color:var(--mute)}.log .ok{color:var(--rose)}
 .pas{padding:12px 0 12px 12px;border-top:1px solid var(--line);border-left:3px solid transparent}
 .pas.use{border-left-color:var(--rose)}
-.pas p{margin:4px 0;color:#eadff2;font-size:15px}
+.pas p{margin:4px 0;color:#dfe6ff;font-size:15px}
 .step{border:1px solid var(--line);border-radius:10px;padding:14px 16px}
 .step.run{border-color:var(--rose)}.step .row{justify-content:space-between}
-.step pre{margin:8px 0 0;font:14px/1.5 ui-monospace,Menlo,monospace;color:#eadff2;white-space:pre-wrap;overflow-wrap:anywhere}
+.step pre{margin:8px 0 0;font:14px/1.5 ui-monospace,Menlo,monospace;color:#dfe6ff;white-space:pre-wrap;overflow-wrap:anywhere}
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:6px 10px 6px 0;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
 summary{cursor:pointer;line-height:44px}
 .sev{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;padding:10px 0;border-top:1px solid var(--line)}.sev b{font-weight:600}.sev p{font-size:15px;margin-top:2px}.sev>:last-child{color:var(--rose);font-variant-numeric:tabular-nums}.sev.pass>:last-child{color:var(--mute)}
 .code .cb{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;border-bottom:1px solid var(--line);margin-bottom:12px}.cb button{border:0;border-bottom:2px solid transparent;border-radius:0;padding:8px 0;color:var(--mute)}.cb [aria-selected=true]{color:#fff;border-color:var(--rose)}.cb .cp{margin-left:auto;color:var(--rose)}
-.code pre{margin:0;max-height:460px;overflow:auto;font:14px/1.55 ui-monospace,Menlo,monospace;color:#eadff2}
+.code pre{margin:0;max-height:460px;overflow:auto;font:14px/1.55 ui-monospace,Menlo,monospace;color:#dfe6ff}
 .erd{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 64px;align-items:center}.erd svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.erd .colm{display:grid;gap:20px}
-.tb{position:relative;border:1px solid var(--dusk);border-radius:8px;background:var(--up);overflow:hidden;font-size:14px}.tb h4{margin:0;padding:8px 12px;font-size:15px;font-weight:600;background:var(--dusk);color:#120a16;overflow-wrap:anywhere}.tb.fact{border-color:var(--rose)}.tb.fact h4{background:var(--rose)}.tb div{display:flex;justify-content:space-between;gap:8px;padding:4px 12px;border-top:1px solid var(--line);overflow-wrap:anywhere}.tb div span:last-child{color:var(--mute);flex:none}.tb .k{color:var(--rose)}
-.story{display:block;width:100%;text-align:left;height:auto;padding:12px;margin-top:8px}.story small{display:block}.story[aria-pressed=true]{border-color:var(--rose);background:#ff8fa31c}
+.tb{position:relative;border:1px solid var(--dusk);border-radius:8px;background:var(--up);overflow:hidden;font-size:14px}.tb h4{margin:0;padding:8px 12px;font-size:15px;font-weight:600;background:var(--dusk);color:#060a20;overflow-wrap:anywhere}.tb.fact{border-color:var(--rose)}.tb.fact h4{background:var(--rose)}.tb div{display:flex;justify-content:space-between;gap:8px;padding:4px 12px;border-top:1px solid var(--line);overflow-wrap:anywhere}.tb div span:last-child{color:var(--mute);flex:none}.tb .k{color:var(--rose)}
+.story{display:block;width:100%;text-align:left;height:auto;padding:12px;margin-top:8px}.story small{display:block}.story[aria-pressed=true]{border-color:var(--rose);background:#3fe6ff1c}
 @media(max-width:820px){.erd{grid-template-columns:minmax(0,1fr)}.erd svg{display:none}}
 @media(max-width:820px){.g{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.pair{grid-template-columns:minmax(0,1fr)}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.set{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
@@ -179,7 +181,7 @@ summary{cursor:pointer;line-height:44px}
   <div class="g">
     <div class="stack"><div class="box stack"><label for="s-topic">Topic</label><div class="ask"><select id="s-topic"><option>Technology</option><option>Business</option><option>Science</option><option>World</option><option>India</option></select><button class="go" id="s-find" type="button">Find news</button></div><div id="s-list"><small id="s-note">Reads the latest headlines from public news feeds. You can also write a story below.</small></div></div>
       <div class="box stack"><h3>Story on the post</h3><label for="s-h">Headline<input type="text" id="s-h" maxlength="110"></label><label for="s-p">Key points, one per line<textarea id="s-p" maxlength="400" style="min-height:110px"></textarea></label><label for="s-src">Source<input type="text" id="s-src" maxlength="60"></label>
-      <label for="s-pal">Colours<select id="s-pal"><option value="0">Plum</option><option value="1">Rose</option><option value="2">White</option></select></label></div></div>
+      <label for="s-pal">Colours<select id="s-pal"><option value="0">Night</option><option value="1">Electric</option><option value="2">White</option></select></label></div></div>
     <div class="stack"><div class="box stack"><h3>Instagram post</h3><canvas id="s-cv" width="1080" height="1350" role="img" aria-label="Preview of the Instagram post" style="width:100%;max-width:440px;border-radius:8px"></canvas><label for="s-cap">Caption</label><textarea id="s-cap" maxlength="2200" style="min-height:170px"></textarea><div class="row"><button class="go" id="s-dl" type="button">Save image</button><button id="s-cp" type="button">Copy caption</button><small id="s-msg"></small></div></div>
       <div class="box"><h3>The scheduled job</h3><div id="s-job" style="margin-top:8px"></div></div></div>
   </div>
@@ -466,7 +468,7 @@ const ddl=T=>{const o=[...T].sort((a,b)=>(a.kind==='fact')-(b.kind==='fact')),do
 const loadSql=(T,sheet='raw_sheet')=>{const src=c=>c.t==='STRING'?bt(c.h):c.t==='DATE'?`to_date(${bt(c.h)})`:`CAST(${bt(c.h)} AS ${c.t})`;return'-- Fill the model from the original sheet\n'+T.slice().sort((a,b)=>(a.kind==='fact')-(b.kind==='fact')).map(t=>{if(t.name==='dim_date'){const f=T[0].cols.filter(c=>c.ref==='dim_date.date_key');return`INSERT OVERWRITE dim_date\nSELECT DISTINCT\n  CAST(date_format(d, 'yyyyMMdd') AS INT), d, month(d), date_format(d, 'MMMM'), quarter(d), year(d)\nFROM (\n${f.map(c=>`  SELECT to_date(${bt(c.h)}) AS d FROM ${sheet}`).join('\n  UNION\n')}\n)\nWHERE d IS NOT NULL;`}
  if(t.kind==='dim')return`INSERT OVERWRITE ${t.name}\nSELECT\n${t.cols.map((c,i)=>'  '+(i?`max(${src(c)})`:src(c))+' AS '+c.n).join(',\n')}\nFROM ${sheet}\nWHERE ${bt(t.cols[0].h)} IS NOT NULL\nGROUP BY ${src(t.cols[0])};`;
  return`INSERT OVERWRITE ${t.name}\nSELECT\n${t.cols.map(c=>'  '+(c.ref==='dim_date.date_key'?`CAST(date_format(to_date(${bt(c.h)}), 'yyyyMMdd') AS INT)`:src(c))+' AS '+c.n).join(',\n')}\nFROM ${sheet};`}).join('\n\n')+'\n'};
-let MT=null;const lines=()=>{const b=$('m-erd'),s=b.querySelector('svg');if(!s||!MT)return;const B=b.getBoundingClientRect();s.replaceChildren(...MT.flatMap(t=>t.cols.filter(c=>c.ref).map(c=>{const a=b.querySelector(`[data-c="${t.name}.${c.n}"]`),z=b.querySelector(`[data-t="${c.ref.split('.')[0]}"] h4`);if(!a||!z)return null;const A=a.getBoundingClientRect(),Z=z.getBoundingClientRect(),same=Math.abs(A.left-Z.left)<30,rt=Z.left>A.left,x1=(rt||same?A.right:A.left)-B.left,x2=(same?Z.right:rt?Z.left:Z.right)-B.left,y1=A.top+A.height/2-B.top,y2=Z.top+Z.height/2-B.top,mx=same?x1+34:(x1+x2)/2,p=document.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('d',`M${x1} ${y1}C${mx} ${y1} ${mx} ${y2} ${x2} ${y2}`);p.setAttribute('fill','none');p.setAttribute('stroke','#ff8fa3');p.setAttribute('stroke-width','1.5');return p}).filter(Boolean)))};
+let MT=null;const lines=()=>{const b=$('m-erd'),s=b.querySelector('svg');if(!s||!MT)return;const B=b.getBoundingClientRect();s.replaceChildren(...MT.flatMap(t=>t.cols.filter(c=>c.ref).map(c=>{const a=b.querySelector(`[data-c="${t.name}.${c.n}"]`),z=b.querySelector(`[data-t="${c.ref.split('.')[0]}"] h4`);if(!a||!z)return null;const A=a.getBoundingClientRect(),Z=z.getBoundingClientRect(),same=Math.abs(A.left-Z.left)<30,rt=Z.left>A.left,x1=(rt||same?A.right:A.left)-B.left,x2=(same?Z.right:rt?Z.left:Z.right)-B.left,y1=A.top+A.height/2-B.top,y2=Z.top+Z.height/2-B.top,mx=same?x1+34:(x1+x2)/2,p=document.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('d',`M${x1} ${y1}C${mx} ${y1} ${mx} ${y2} ${x2} ${y2}`);p.setAttribute('fill','none');p.setAttribute('stroke','#3fe6ff');p.setAttribute('stroke-width','1.5');return p}).filter(Boolean)))};
 new ResizeObserver(lines).observe($('m-erd'));
 const drawModel=m=>{MT=m.tables;const card=t=>{const c=el('div',{className:'tb'+(t.kind==='fact'?' fact':'')},el('h4',{textContent:t.name}),...t.cols.map(c=>{const r=el('div',{},el('span',{textContent:c.n+(c.k==='pk'?' (key)':c.k==='fk'?' (link)':''),className:c.k?'k':''}),el('span',{textContent:c.t}));r.dataset.c=t.name+'.'+c.n;return r}));c.dataset.t=t.name;return c},F=MT.filter(t=>t.kind==='fact'),D=MT.filter(t=>t.kind!=='fact');if(!F.length)F.push(D.shift());const cols=[D.filter((_,i)=>i%2===0),F,D.filter((_,i)=>i%2)];
  $('m-erd').replaceChildren(document.createElementNS('http://www.w3.org/2000/svg','svg'),...cols.map(c=>el('div',{className:'colm'},...c.map(card))));$('m-notes').replaceChildren(...m.notes.map(n=>el('p',{textContent:n,style:'margin-top:6px;font-size:15px'})));requestAnimationFrame(lines);codeBox('m-code',{'Create tables':ddl(MT),...(m.load?{'Load from the sheet':loadSql(MT)}:{})})};
@@ -578,11 +580,11 @@ const eRun=async()=>{if($('e-run').disabled)return;$('e-run').disabled=true;cons
 $('e-run').onclick=eRun;$('e-data').oninput=soon(()=>eKeys());openCsv('e-file',t=>{$('e-data').value=t.slice(0,400000);eKeys()});const eReset=()=>{$('e-req').value=E1;$('e-data').value=E0;eKeys()};$('e-reset').onclick=eReset;eReset();eRun();
 
 /* ---------- social ---------- */
-const PAL=[['#1a0f1f','#ffffff','#ff8fa3','#c9bcd6'],['#ff8fa3','#1a0f1f','#1a0f1f','#4a1f2f'],['#ffffff','#1a0f1f','#c23a55','#5d4a68']];
+const PAL=[['#050818','#ffffff','#3fe6ff','#b4bfe8'],['#3fe6ff','#050818','#050818','#0d2a55'],['#ffffff','#050818','#ff3fa4','#46508a']];
 const wrap=(c,t,w)=>{const L=[];let l='';for(const x of t.split(/\s+/)){if(l&&c.measureText(l+' '+x).width>w){L.push(l);l=x}else l=l?l+' '+x:x}if(l)L.push(l);return L};
 const post=()=>{const v=$('s-cv'),c=v.getContext('2d'),[bg,ink,ac,mu]=PAL[+$('s-pal').value],h=$('s-h').value.trim()||'Your headline',P=$('s-p').value.split('\n').map(x=>x.trim()).filter(Boolean).slice(0,3),W=1080,X=84;c.fillStyle=bg;c.fillRect(0,0,W,1350);
  c.fillStyle=ac;for(let i=0;i<7;i++)for(let j=0;j<9;j++){const k=((i*7+j*13)%11)/11,y=70+i*20;if(j>2)c.globalAlpha=1;else c.globalAlpha=.35;c.fillRect(X+j*104+(j<3?k*40:0),y+(j<3?k*14-7:0),j<3?8:30+k*52,5)}c.globalAlpha=1;
- let fs=104,L;do{c.font=`500 ${fs}px "Inter Tight",Inter,sans-serif`;L=wrap(c,h,W-X*2);fs-=6}while((L.length>5||L.some(l=>c.measureText(l).width>W-X*2))&&fs>50);fs+=6;let y=290+fs;c.fillStyle=ink;L.forEach(l=>{c.fillText(l,X,y);y+=fs*1.08});y+=34;
+ let fs=104,L;do{c.font=`500 ${fs}px "Chakra Petch",Inter,sans-serif`;L=wrap(c,h,W-X*2);fs-=6}while((L.length>5||L.some(l=>c.measureText(l).width>W-X*2))&&fs>50);fs+=6;let y=290+fs;c.fillStyle=ink;L.forEach(l=>{c.fillText(l,X,y);y+=fs*1.08});y+=34;
  c.font='400 40px Inter,sans-serif';for(const p of P){const K=wrap(c,p,W-X*2-44);if(y+K.length*54>1220)break;c.fillStyle=ac;c.fillRect(X,y-26,20,20);c.fillStyle=ink;K.forEach(l=>{c.fillText(l,X+44,y);y+=54});y+=22}
  c.fillStyle=mu;c.font='400 32px Inter,sans-serif';const s=$('s-src').value.trim();if(s)c.fillText('Source: '+s,X,1276)};
 const capt=()=>{const h=$('s-h').value.trim(),P=$('s-p').value.split('\n').map(x=>x.trim()).filter(Boolean),s=$('s-src').value.trim(),t=snake($('s-topic').value).replace(/_(.)/g,(_,x)=>x.toUpperCase());return[h,P.join('\n'),s?'Source: '+s:'',`#news${t?' #'+t:''}`].filter(Boolean).join('\n\n')};

@@ -29,6 +29,8 @@ To use your own domain, open the Worker in the Cloudflare dashboard, then its do
 ## Files
 
     public/index.html   portfolio
+    public/scene.js     3D data scene (WebGL, no library)
+    public/fonts        Chakra Petch (SIL Open Font License)
     public/lab.html     the seven tools
     public/ai.js        connects the tools to the server
     public/vectors.json word vectors for search (GloVe, via wink-embeddings-sg-100d, MIT)
