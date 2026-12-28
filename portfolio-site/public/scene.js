@@ -70,11 +70,16 @@ window.dataScene = (canvas) => {
     p = mix(p, q, e); p.xz *= rot(mid * (aR.x - .5) * 2.6); p += aS * mid * .55;
     vec3 c = mix(c1, c2, e) + mid * .15; float s = mix(s1, s2, e) + mid * 1.4, a = mix(a1, a2, e);
     p.xz *= rot(uRot); p.yz *= rot(uTilt);
-    float go = smoothstep(0., 1., uBurst * 1.35 - aR.z * .35), form = smoothstep(0., 1., uIntro * 1.5 - aR.x * .5);
-    vec3 start = mix(aS * (2.4 + aR.y), vec3(aI, 0.), form);
+    float go = smoothstep(0., 1., uBurst * 1.35 - aR.z * .35), form = smoothstep(0., 1., (uIntro - .34) * 2.9 - aR.z * .5);
+    /* loader: fly through a tunnel of records, then pull them together into the initials */
+    float tz = fract(aR.z + uT * (.32 + aR.y * .1)) * 7. - 3.4, ta = aR.x * 6.2832 + tz * .55 + uT * .5, tr = .55 + aR.w * 1.5;
+    vec3 start = mix(vec3(cos(ta) * tr, sin(ta) * tr, tz), vec3(aI, 0.), form);
+    start.xy *= rot(form * (1. - form) * 5.);
+    float sweep = exp(-pow((aI.x + aI.y * .3 - (uIntro - .72) * 9. + 1.2) * 3., 2.)) * form;
     p = mix(start, p, go); p += aS * sin(go * 3.1416) * .8;
-    c = mix(mix(VIOLET, CYAN, aI.x * .5 + .5), c, go); a = mix(.8, a, go); s = mix(2.6, s, go);
-    float depth = 4.4 / max(.6, 4.4 - p.z), size = mix(uAsp < 1. ? uAsp * .72 : .62, uScale, go);
+    vec3 c0 = mix(mix(VIOLET, CYAN, aR.x), mix(VIOLET, CYAN, aI.x * .5 + .5), form); c0 = mix(c0, PINK, step(.88, aR.y) * (1. - form)) + sweep * .9;
+    c = mix(c0, c, go); a = mix(.35 + form * .5 + (1. - form) * smoothstep(-3.4, 1., tz) * .9, a, go); s = mix(mix(4.2, 2.5, form) + sweep * 2.4, s, go);
+    float depth = 4.4 / max(.6, 4.4 - p.z), size = mix(mix(1., uAsp < 1. ? uAsp * .58 : .4, form), uScale, go);
     vec2 xy = p.xy * size * depth / vec2(uAsp, 1.) + uOff * go;
     vec2 d = (xy - uMouse) * vec2(uAsp, 1.); float l = length(d) + .0001;
     xy += d / l / vec2(uAsp, 1.) * .17 * exp(-l * l * 16.);
