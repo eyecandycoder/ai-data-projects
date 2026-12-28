@@ -2,18 +2,18 @@
 
 Seven tools that solve everyday data problems, plus a Databricks job that turns news into Instagram posts.
 
-**Live site:** https://abhishek-portfolio.abhishekchauhan.workers.dev
-**Try the tools:** https://abhishek-portfolio.abhishekchauhan.workers.dev/lab
+**Live site:** https://me.abhishekchauhan.workers.dev
+**Try the tools:** https://me.abhishekchauhan.workers.dev/lab
 
 | Project | What it does | Try it |
 |---|---|---|
-| LLM gateway | Support inbox that hides personal details and falls back when a model fails | [Open](https://abhishek-portfolio.abhishekchauhan.workers.dev/lab#gateway) |
-| RAG pipeline | Reads a contract, answers with the exact clause and flags missing points | [Open](https://abhishek-portfolio.abhishekchauhan.workers.dev/lab#rag) |
-| Agent orchestration | Finds where a sales change came from in a CSV | [Open](https://abhishek-portfolio.abhishekchauhan.workers.dev/lab#agents) |
-| Data quality agent | Finds bad rows and writes PySpark checks | [Open](https://abhishek-portfolio.abhishekchauhan.workers.dev/lab#quality) |
-| Data model generator | Turns one wide sheet into fact and dimension tables with SQL | [Open](https://abhishek-portfolio.abhishekchauhan.workers.dev/lab#model) |
-| ETL pipeline generator | Turns plain English into a PySpark job and an Airflow schedule | [Open](https://abhishek-portfolio.abhishekchauhan.workers.dev/lab#etl) |
-| News to post | Turns current headlines into an Instagram image and caption | [Open](https://abhishek-portfolio.abhishekchauhan.workers.dev/lab#social) |
+| LLM gateway | Support inbox that hides personal details and falls back when a model fails | [Open](https://me.abhishekchauhan.workers.dev/lab#gateway) |
+| RAG pipeline | Reads a contract, answers with the exact clause and flags missing points | [Open](https://me.abhishekchauhan.workers.dev/lab#rag) |
+| Agent orchestration | Finds where a sales change came from in a CSV | [Open](https://me.abhishekchauhan.workers.dev/lab#agents) |
+| Data quality agent | Finds bad rows and writes PySpark checks | [Open](https://me.abhishekchauhan.workers.dev/lab#quality) |
+| Data model generator | Turns one wide sheet into fact and dimension tables with SQL | [Open](https://me.abhishekchauhan.workers.dev/lab#model) |
+| ETL pipeline generator | Turns plain English into a PySpark job and an Airflow schedule | [Open](https://me.abhishekchauhan.workers.dev/lab#etl) |
+| News to post | Turns current headlines into an Instagram image and caption | [Open](https://me.abhishekchauhan.workers.dev/lab#social) |
 
 ## How it works
 

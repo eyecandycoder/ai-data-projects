@@ -13,7 +13,7 @@ Visitors do not sign in to anything.
        npx wrangler login
        npx wrangler deploy
 
-The last command prints your live address, like `https://abhishek-portfolio.YOUR-NAME.workers.dev`.
+The last command prints your live address, like `https://me.YOUR-NAME.workers.dev`.
 Run `npx wrangler deploy` again after any change.
 
 To use your own domain, open the Worker in the Cloudflare dashboard, then its domain settings.
