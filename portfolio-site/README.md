@@ -30,6 +30,7 @@ To use your own domain, open the Worker in the Cloudflare dashboard, then its do
 
     public/index.html   portfolio
     public/scene.js     3D data scene (WebGL, no library)
+    public/art.js       animated artwork for the seven projects
     public/fonts        Chakra Petch (SIL Open Font License)
     public/lab.html     the seven tools
     public/ai.js        connects the tools to the server

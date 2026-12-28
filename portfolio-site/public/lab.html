@@ -43,7 +43,7 @@ input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--rose)}
 .tabs button{flex:none;border:0;border-bottom:3px solid transparent;border-radius:0;padding:10px 0;color:var(--mute)}
 .tabs [aria-selected=true]{color:#fff;border-color:var(--rose)}
 main{background:linear-gradient(#0c1338,#070b22);padding-block:clamp(28px,4vw,56px) clamp(48px,6vw,88px)}
-.intro p{margin:12px 0 28px}.intro p b{color:#fff;font-weight:600}
+.intro{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px 48px;align-items:center;margin-bottom:28px}.intro p{margin:12px 0 0}.pic{border-radius:14px;box-shadow:0 0 0 1.5px #252f66,0 14px 60px #3fe6ff24}@media(max-width:820px){.intro{grid-template-columns:minmax(0,1fr)}.pic{order:-1}}.intro p b{color:#fff;font-weight:600}
 .file{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border:1px solid var(--dusk);border-radius:8px;color:#fff;font-weight:500;font-size:16px;cursor:pointer}.file:hover{border-color:var(--rose)}.file input{position:absolute;opacity:0;width:1px;height:1px}.file:focus-within{outline:2px solid var(--rose);outline-offset:2px}
 .kv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.kv b{display:block;font-size:18px;font-weight:600}
 .bar{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,5fr) minmax(0,3fr);gap:10px;align-items:center;font-size:14px;padding:5px 0;font-variant-numeric:tabular-nums}.bar i{display:block;height:12px;border-radius:3px;background:var(--dusk)}.bar.top i{background:var(--rose)}.bar>:last-child{text-align:right}
@@ -95,7 +95,7 @@ summary{cursor:pointer;line-height:44px}
 <main class="band"><div class="in">
 
 <section id="v-gateway" role="tabpanel" aria-labelledby="t-gateway">
-  <div class="intro"><h2>A support inbox that survives AI outages</h2><p><b>The problem:</b> support teams that rely on one AI provider stop when it does, and customers paste card and ID numbers into messages. <b>This LLM gateway</b> hides personal details before anything is sent, then sorts the message and drafts a reply. If a provider fails, it retries and falls back to the next one. Set a provider to Down and try it.</p></div>
+  <div class="intro"><div><h2>A support inbox that survives AI outages</h2><p><b>The problem:</b> support teams that rely on one AI provider stop when it does, and customers paste card and ID numbers into messages. <b>This LLM gateway</b> hides personal details before anything is sent, then sorts the message and drafts a reply. If a provider fails, it retries and falls back to the next one. Set a provider to Down and try it.</p></div><span class="pic" data-art="gateway"></span></div>
   <div class="g">
     <div class="stack">
       <div class="box"><h3>Providers, in order</h3><div id="provs" style="margin-top:12px"></div></div>
@@ -115,7 +115,7 @@ summary{cursor:pointer;line-height:44px}
 </section>
 
 <section id="v-rag" role="tabpanel" aria-labelledby="t-rag" hidden>
-  <div class="intro"><h2>Know what you are signing</h2><p><b>The problem:</b> people sign rent agreements, policies and offer letters without finding the clause that costs them money. <b>This RAG pipeline</b> reads your document, answers from it with the exact clause, and lists important points it never mentions. Search blends keywords (BM25) with word meaning. It is a reading aid, not legal advice.</p></div>
+  <div class="intro"><div><h2>Know what you are signing</h2><p><b>The problem:</b> people sign rent agreements, policies and offer letters without finding the clause that costs them money. <b>This RAG pipeline</b> reads your document, answers from it with the exact clause, and lists important points it never mentions. Search blends keywords (BM25) with word meaning. It is a reading aid, not legal advice.</p></div><span class="pic" data-art="rag"></span></div>
   <div class="g">
     <div class="stack">
       <div class="box stack"><label for="r-doc">Document (a made-up rent agreement is loaded)</label><textarea id="r-doc" maxlength="60000"></textarea><div class="row"><label class="file" for="r-file">Open PDF or text<input type="file" id="r-file" accept=".pdf,.txt,.md,application/pdf,text/plain"></label><button id="r-reset" type="button">Restore sample</button><small id="r-stat"></small></div><small>Files are read in your browser. For AI answers, only the passages used are sent to the AI model.</small></div>
@@ -133,7 +133,7 @@ summary{cursor:pointer;line-height:44px}
 </section>
 
 <section id="v-agents" role="tabpanel" aria-labelledby="t-agents" hidden>
-  <div class="intro"><h2>Find out why the number changed</h2><p><b>The problem:</b> sales drop, and someone spends a day slicing spreadsheets to find out where. <b>This team of agents</b> cleans the file, tests every column at the same time, drills into the biggest cause and writes it up. A checker rejects any number that is not in your data.</p></div>
+  <div class="intro"><div><h2>Find out why the number changed</h2><p><b>The problem:</b> sales drop, and someone spends a day slicing spreadsheets to find out where. <b>This team of agents</b> cleans the file, tests every column at the same time, drills into the biggest cause and writes it up. A checker rejects any number that is not in your data.</p></div><span class="pic" data-art="agents"></span></div>
   <div class="stack">
     <div class="box stack"><div class="row"><label class="file" for="a-file">Open your CSV<input type="file" id="a-file" accept=".csv,.tsv,.txt,text/csv"></label><button id="a-sample" type="button">Use sample sales</button><small id="a-stat"></small></div>
       <div class="set"><label for="a-m">Number to explain<select id="a-m"></select></label><label for="a-a">From<select id="a-a"></select></label><label for="a-b">To<select id="a-b"></select></label></div>
@@ -145,7 +145,7 @@ summary{cursor:pointer;line-height:44px}
   </div>
 </section>
 <section id="v-quality" role="tabpanel" aria-labelledby="t-quality" hidden>
-  <div class="intro"><h2>Catch bad data before the report does</h2><p><b>The problem:</b> duplicates, misspelt cities and impossible values reach dashboards and nobody notices. <b>This data quality agent</b> profiles every column, finds the problems, writes rules for the next load and tests each rule on your file. It gives you PySpark checks and a cleaned copy.</p></div>
+  <div class="intro"><div><h2>Catch bad data before the report does</h2><p><b>The problem:</b> duplicates, misspelt cities and impossible values reach dashboards and nobody notices. <b>This data quality agent</b> profiles every column, finds the problems, writes rules for the next load and tests each rule on your file. It gives you PySpark checks and a cleaned copy.</p></div><span class="pic" data-art="quality"></span></div>
   <div class="stack">
     <div class="box row"><label class="file" for="q-file">Open your CSV<input type="file" id="q-file" accept=".csv,.tsv,.txt,text/csv"></label><button id="q-sample" type="button">Use sample customers</button><button class="go" id="q-run" type="button">Check the data</button><small id="q-stat"></small></div>
     <div class="box nums" id="q-nums"></div>
@@ -156,7 +156,7 @@ summary{cursor:pointer;line-height:44px}
 </section>
 
 <section id="v-model" role="tabpanel" aria-labelledby="t-model" hidden>
-  <div class="intro"><h2>From one messy sheet to a proper data model</h2><p><b>The problem:</b> everything lives in one wide sheet, so names repeat and reports disagree. <b>This data model generator</b> works out which columns belong together from the data itself, designs fact and dimension tables, and writes the SQL. With live AI on, you can also describe your business in words.</p></div>
+  <div class="intro"><div><h2>From one messy sheet to a proper data model</h2><p><b>The problem:</b> everything lives in one wide sheet, so names repeat and reports disagree. <b>This data model generator</b> works out which columns belong together from the data itself, designs fact and dimension tables, and writes the SQL. With live AI on, you can also describe your business in words.</p></div><span class="pic" data-art="model"></span></div>
   <div class="stack">
     <div class="box stack"><label for="m-in">Paste rows with a header line, or describe your business</label><textarea id="m-in" maxlength="400000" style="min-height:170px" spellcheck="false"></textarea>
       <div class="row"><button class="go" id="m-run" type="button">Generate model</button><label class="file" for="m-file">Open CSV<input type="file" id="m-file" accept=".csv,.tsv,.txt,text/csv"></label><button id="m-s1" type="button">Sample sheet</button><button id="m-s2" type="button">Sample description</button><small id="m-stat"></small></div></div>
@@ -166,7 +166,7 @@ summary{cursor:pointer;line-height:44px}
 </section>
 
 <section id="v-etl" role="tabpanel" aria-labelledby="t-etl" hidden>
-  <div class="intro"><h2>Say what you want, get the pipeline</h2><p><b>The problem:</b> every new feed means writing the same cleaning code again. <b>This ETL generator</b> turns a plain request into a checked list of steps, runs them on your rows so you can see the result, then writes the PySpark job and the Airflow schedule. The AI only chooses steps. Fixed templates write the code.</p></div>
+  <div class="intro"><div><h2>Say what you want, get the pipeline</h2><p><b>The problem:</b> every new feed means writing the same cleaning code again. <b>This ETL generator</b> turns a plain request into a checked list of steps, runs them on your rows so you can see the result, then writes the PySpark job and the Airflow schedule. The AI only chooses steps. Fixed templates write the code.</p></div><span class="pic" data-art="etl"></span></div>
   <div class="g">
     <div class="stack"><div class="box stack"><label for="e-req">What should the pipeline do?</label><textarea id="e-req" maxlength="2000" style="min-height:190px"></textarea>
       <label for="e-data">Example rows</label><textarea id="e-data" maxlength="400000" style="min-height:150px" spellcheck="false"></textarea>
@@ -177,7 +177,7 @@ summary{cursor:pointer;line-height:44px}
 </section>
 
 <section id="v-social" role="tabpanel" aria-labelledby="t-social" hidden>
-  <div class="intro"><h2>Today's news, ready to post</h2><p><b>The problem:</b> a news page needs fresh posts every day, and making each one by hand takes hours. <b>This social media agent</b> finds the latest stories, writes the headline and caption, and designs the image. The scheduled version runs as a Databricks job and publishes to Instagram.</p></div>
+  <div class="intro"><div><h2>Today's news, ready to post</h2><p><b>The problem:</b> a news page needs fresh posts every day, and making each one by hand takes hours. <b>This social media agent</b> finds the latest stories, writes the headline and caption, and designs the image. The scheduled version runs as a Databricks job and publishes to Instagram.</p></div><span class="pic" data-art="social"></span></div>
   <div class="g">
     <div class="stack"><div class="box stack"><label for="s-topic">Topic</label><div class="ask"><select id="s-topic"><option>Technology</option><option>Business</option><option>Science</option><option>World</option><option>India</option></select><button class="go" id="s-find" type="button">Find news</button></div><div id="s-list"><small id="s-note">Reads the latest headlines from public news feeds. You can also write a story below.</small></div></div>
       <div class="box stack"><h3>Story on the post</h3><label for="s-h">Headline<input type="text" id="s-h" maxlength="110"></label><label for="s-p">Key points, one per line<textarea id="s-p" maxlength="400" style="min-height:110px"></textarea></label><label for="s-src">Source<input type="text" id="s-src" maxlength="60"></label>
@@ -190,6 +190,7 @@ summary{cursor:pointer;line-height:44px}
 </div></main>
 
 <script src="/ai.js"></script>
+<script src="/art.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <script>
 {
