@@ -35,6 +35,15 @@ To use your own domain, open the Worker in the Cloudflare dashboard, then its do
     public/lab.html     the seven tools
     public/ai.js        connects the tools to the server
     public/vectors.json word vectors for search (GloVe, via wink-embeddings-sg-100d, MIT)
+    public/case-study.html  how the sales investigator was tested and rebuilt
+    public/analysis.js  finds the cause of a change (no page code)
     src/worker.js       server: AI answers and news feeds
 
 `npm test` runs the server tests.
+
+## Scoring the sales investigator
+
+    node evals/run.mjs 1001 20
+
+This makes 200 sales files with a planted cause and scores the first and current versions. Seeds 1 to
+20 were used for tuning, and 1001 to 1020 were kept aside. Saved results are in `evals/results.json`.

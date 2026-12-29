@@ -1,0 +1,1510 @@
+{
+ "first": 1001,
+ "files": 200,
+ "total": {
+  "v1": {
+   "right": 113,
+   "unsure": 8,
+   "wrong": 79
+  },
+  "v2": {
+   "right": 126,
+   "unsure": 54,
+   "wrong": 20
+  }
+ },
+ "tally": {
+  "one_fall": {
+   "files": 20,
+   "v1_right": 20,
+   "v1_unsure": 0,
+   "v1_wrong": 0,
+   "v2_right": 17,
+   "v2_unsure": 1,
+   "v2_wrong": 2
+  },
+  "one_rise": {
+   "files": 20,
+   "v1_right": 18,
+   "v1_unsure": 0,
+   "v1_wrong": 2,
+   "v2_right": 11,
+   "v2_unsure": 8,
+   "v2_wrong": 1
+  },
+  "gone": {
+   "files": 20,
+   "v1_right": 19,
+   "v1_unsure": 0,
+   "v1_wrong": 1,
+   "v2_right": 18,
+   "v2_unsure": 0,
+   "v2_wrong": 2
+  },
+  "two_way": {
+   "files": 20,
+   "v1_right": 11,
+   "v1_unsure": 1,
+   "v1_wrong": 8,
+   "v2_right": 9,
+   "v2_unsure": 9,
+   "v2_wrong": 2
+  },
+  "three_way": {
+   "files": 20,
+   "v1_right": 2,
+   "v1_unsure": 0,
+   "v1_wrong": 18,
+   "v2_right": 4,
+   "v2_unsure": 16,
+   "v2_wrong": 0
+  },
+  "messy": {
+   "files": 20,
+   "v1_right": 8,
+   "v1_unsure": 0,
+   "v1_wrong": 12,
+   "v2_right": 11,
+   "v2_unsure": 8,
+   "v2_wrong": 1
+  },
+  "hidden": {
+   "files": 20,
+   "v1_right": 17,
+   "v1_unsure": 0,
+   "v1_wrong": 3,
+   "v2_right": 12,
+   "v2_unsure": 6,
+   "v2_wrong": 2
+  },
+  "two_causes": {
+   "files": 20,
+   "v1_right": 0,
+   "v1_unsure": 7,
+   "v1_wrong": 13,
+   "v2_right": 7,
+   "v2_unsure": 6,
+   "v2_wrong": 7
+  },
+  "everyone": {
+   "files": 20,
+   "v1_right": 18,
+   "v1_unsure": 0,
+   "v1_wrong": 2,
+   "v2_right": 19,
+   "v2_unsure": 0,
+   "v2_wrong": 1
+  },
+  "nothing": {
+   "files": 20,
+   "v1_right": 0,
+   "v1_unsure": 0,
+   "v1_wrong": 20,
+   "v2_right": 18,
+   "v2_unsure": 0,
+   "v2_wrong": 2
+  }
+ },
+ "rows": [
+  {
+   "kind": "one_fall",
+   "seed": 1001,
+   "want": "East",
+   "v1": "East",
+   "v2": "East"
+  },
+  {
+   "kind": "one_fall",
+   "seed": 1002,
+   "want": "Repair",
+   "v1": "Repair",
+   "v2": "Repair"
+  },
+  {
+   "kind": "one_fall",
+   "seed": 1003,
+   "want": "Kochi",
+   "v1": "Kochi",
+   "v2": "Kochi"
+  },
+  {
+   "kind": "one_fall",
+   "seed": 1004,
+   "want": "Card",
+   "v1": "Card",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "one_fall",
+   "seed": 1005,
+   "want": "Snacks",
+   "v1": "Snacks",
+   "v2": "Snacks"
+  },
+  {
+   "kind": "one_fall",
+   "seed": 1006,
+   "want": "Referral",
+   "v1": "Referral",
+   "v2": "Referral"
+  },
+  {
+   "kind": "one_fall",
+   "seed": 1007,
+   "want": "Search",
+   "v1": "Search",
+   "v2": "Search"
+  },
+  {
+   "kind": "one_fall",
+   "seed": 1008,
+   "want": "East",
+   "v1": "East",
+   "v2": "East"
+  },
+  {
+   "kind": "one_fall",
+   "seed": 1009,
+   "want": "Store",
+   "v1": "Store",
+   "v2": "Store"
+  },
+  {
+   "kind": "one_fall",
+   "seed": 1010,
+   "want": "Family",
+   "v1": "Family",
+   "v2": "Family"
+  },
+  {
+   "kind": "one_fall",
+   "seed": 1011,
+   "want": "Store",
+   "v1": "Store",
+   "v2": "Store"
+  },
+  {
+   "kind": "one_fall",
+   "seed": 1012,
+   "want": "New",
+   "v1": "New",
+   "v2": "Returning"
+  },
+  {
+   "kind": "one_fall",
+   "seed": 1013,
+   "want": "Jaipur",
+   "v1": "Jaipur",
+   "v2": "Jaipur"
+  },
+  {
+   "kind": "one_fall",
+   "seed": 1014,
+   "want": "Card",
+   "v1": "Card",
+   "v2": "Card"
+  },
+  {
+   "kind": "one_fall",
+   "seed": 1015,
+   "want": "Referral",
+   "v1": "Referral",
+   "v2": "Referral"
+  },
+  {
+   "kind": "one_fall",
+   "seed": 1016,
+   "want": "Plus",
+   "v1": "Plus",
+   "v2": "Plus"
+  },
+  {
+   "kind": "one_fall",
+   "seed": 1017,
+   "want": "Agra",
+   "v1": "Agra",
+   "v2": "Agra"
+  },
+  {
+   "kind": "one_fall",
+   "seed": 1018,
+   "want": "Drinks",
+   "v1": "Drinks",
+   "v2": "Drinks | Jaipur"
+  },
+  {
+   "kind": "one_fall",
+   "seed": 1019,
+   "want": "Indore",
+   "v1": "Indore",
+   "v2": "Indore"
+  },
+  {
+   "kind": "one_fall",
+   "seed": 1020,
+   "want": "North",
+   "v1": "North",
+   "v2": "North"
+  },
+  {
+   "kind": "one_rise",
+   "seed": 1001,
+   "want": "East",
+   "v1": "East + Search",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "one_rise",
+   "seed": 1002,
+   "want": "Bakery",
+   "v1": "Dairy + Kochi",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "one_rise",
+   "seed": 1003,
+   "want": "East",
+   "v1": "East",
+   "v2": "East"
+  },
+  {
+   "kind": "one_rise",
+   "seed": 1004,
+   "want": "Agra",
+   "v1": "Agra",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "one_rise",
+   "seed": 1005,
+   "want": "Snacks",
+   "v1": "Snacks",
+   "v2": "Snacks"
+  },
+  {
+   "kind": "one_rise",
+   "seed": 1006,
+   "want": "Cash",
+   "v1": "Cash",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "one_rise",
+   "seed": 1007,
+   "want": "Dairy",
+   "v1": "Dairy",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "one_rise",
+   "seed": 1008,
+   "want": "South",
+   "v1": "South",
+   "v2": "South"
+  },
+  {
+   "kind": "one_rise",
+   "seed": 1009,
+   "want": "New",
+   "v1": "New",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "one_rise",
+   "seed": 1010,
+   "want": "UPI",
+   "v1": "UPI",
+   "v2": "UPI"
+  },
+  {
+   "kind": "one_rise",
+   "seed": 1011,
+   "want": "Indore",
+   "v1": "Indore",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "one_rise",
+   "seed": 1012,
+   "want": "New",
+   "v1": "New",
+   "v2": "New"
+  },
+  {
+   "kind": "one_rise",
+   "seed": 1013,
+   "want": "Cash",
+   "v1": "Cash",
+   "v2": "Cash"
+  },
+  {
+   "kind": "one_rise",
+   "seed": 1014,
+   "want": "Pune",
+   "v1": "Pune",
+   "v2": "Pune"
+  },
+  {
+   "kind": "one_rise",
+   "seed": 1015,
+   "want": "Basic",
+   "v1": "Basic",
+   "v2": "Basic"
+  },
+  {
+   "kind": "one_rise",
+   "seed": 1016,
+   "want": "Bakery",
+   "v1": "Bakery",
+   "v2": "Bakery"
+  },
+  {
+   "kind": "one_rise",
+   "seed": 1017,
+   "want": "Cash",
+   "v1": "Cash",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "one_rise",
+   "seed": 1018,
+   "want": "Partner",
+   "v1": "Partner",
+   "v2": "Partner"
+  },
+  {
+   "kind": "one_rise",
+   "seed": 1019,
+   "want": "Snacks",
+   "v1": "Snacks",
+   "v2": "Snacks"
+  },
+  {
+   "kind": "one_rise",
+   "seed": 1020,
+   "want": "Install",
+   "v1": "Install",
+   "v2": "Install + Returning"
+  },
+  {
+   "kind": "gone",
+   "seed": 1001,
+   "want": "Drinks",
+   "v1": "Drinks",
+   "v2": "Drinks"
+  },
+  {
+   "kind": "gone",
+   "seed": 1002,
+   "want": "Agra",
+   "v1": "Agra",
+   "v2": "Agra"
+  },
+  {
+   "kind": "gone",
+   "seed": 1003,
+   "want": "West",
+   "v1": "West",
+   "v2": "West"
+  },
+  {
+   "kind": "gone",
+   "seed": 1004,
+   "want": "Plus",
+   "v1": "Plus",
+   "v2": "Plus"
+  },
+  {
+   "kind": "gone",
+   "seed": 1005,
+   "want": "North",
+   "v1": "North",
+   "v2": "North"
+  },
+  {
+   "kind": "gone",
+   "seed": 1006,
+   "want": "Returning",
+   "v1": "Install + Meerut + New",
+   "v2": "Install + Meerut | Returning"
+  },
+  {
+   "kind": "gone",
+   "seed": 1007,
+   "want": "Dairy",
+   "v1": "Dairy",
+   "v2": "Dairy"
+  },
+  {
+   "kind": "gone",
+   "seed": 1008,
+   "want": "East",
+   "v1": "East",
+   "v2": "East"
+  },
+  {
+   "kind": "gone",
+   "seed": 1009,
+   "want": "Agra",
+   "v1": "Agra",
+   "v2": "Agra"
+  },
+  {
+   "kind": "gone",
+   "seed": 1010,
+   "want": "Partner",
+   "v1": "Partner",
+   "v2": "Partner"
+  },
+  {
+   "kind": "gone",
+   "seed": 1011,
+   "want": "Phone",
+   "v1": "Phone",
+   "v2": "Phone"
+  },
+  {
+   "kind": "gone",
+   "seed": 1012,
+   "want": "Indore",
+   "v1": "Indore",
+   "v2": "Indore"
+  },
+  {
+   "kind": "gone",
+   "seed": 1013,
+   "want": "Returning",
+   "v1": "Returning",
+   "v2": "Returning"
+  },
+  {
+   "kind": "gone",
+   "seed": 1014,
+   "want": "Snacks",
+   "v1": "Snacks",
+   "v2": "Bakery + Phone | Snacks"
+  },
+  {
+   "kind": "gone",
+   "seed": 1015,
+   "want": "Checkup",
+   "v1": "Checkup",
+   "v2": "Checkup"
+  },
+  {
+   "kind": "gone",
+   "seed": 1016,
+   "want": "Kanpur",
+   "v1": "Kanpur",
+   "v2": "Kanpur"
+  },
+  {
+   "kind": "gone",
+   "seed": 1017,
+   "want": "Student",
+   "v1": "Student",
+   "v2": "Student"
+  },
+  {
+   "kind": "gone",
+   "seed": 1018,
+   "want": "Basic",
+   "v1": "Basic",
+   "v2": "Basic"
+  },
+  {
+   "kind": "gone",
+   "seed": 1019,
+   "want": "New",
+   "v1": "New",
+   "v2": "New"
+  },
+  {
+   "kind": "gone",
+   "seed": 1020,
+   "want": "Bakery",
+   "v1": "Bakery",
+   "v2": "Bakery"
+  },
+  {
+   "kind": "two_way",
+   "seed": 1001,
+   "want": "Plus + South",
+   "v1": "Plus + South",
+   "v2": "Plus + South"
+  },
+  {
+   "kind": "two_way",
+   "seed": 1002,
+   "want": "Family + Referral",
+   "v1": "Family + Referral",
+   "v2": "Family + Referral"
+  },
+  {
+   "kind": "two_way",
+   "seed": 1003,
+   "want": "Plus + Referral",
+   "v1": "Plus",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "two_way",
+   "seed": 1004,
+   "want": "Dairy + Phone",
+   "v1": "Dairy + Phone",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "two_way",
+   "seed": 1005,
+   "want": "Cash + Returning",
+   "v1": "Cash",
+   "v2": "Cash + Returning"
+  },
+  {
+   "kind": "two_way",
+   "seed": 1006,
+   "want": "App + Pune",
+   "v1": "no single cause",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "two_way",
+   "seed": 1007,
+   "want": "Student + West",
+   "v1": "Student",
+   "v2": "Student + West"
+  },
+  {
+   "kind": "two_way",
+   "seed": 1008,
+   "want": "Basic + Search",
+   "v1": "Basic",
+   "v2": "Basic + Search"
+  },
+  {
+   "kind": "two_way",
+   "seed": 1009,
+   "want": "Plus + Search",
+   "v1": "Partner",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "two_way",
+   "seed": 1010,
+   "want": "Cash + Install",
+   "v1": "Cash + Install",
+   "v2": "Cash + Install"
+  },
+  {
+   "kind": "two_way",
+   "seed": 1011,
+   "want": "Family + West",
+   "v1": "Family + West",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "two_way",
+   "seed": 1012,
+   "want": "Referral + Student",
+   "v1": "Student",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "two_way",
+   "seed": 1013,
+   "want": "East + Family",
+   "v1": "East + Family",
+   "v2": "East + Family | Family + South"
+  },
+  {
+   "kind": "two_way",
+   "seed": 1014,
+   "want": "Family + Referral",
+   "v1": "Referral",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "two_way",
+   "seed": 1015,
+   "want": "App + Bakery",
+   "v1": "App + Bakery",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "two_way",
+   "seed": 1016,
+   "want": "Partner + Student",
+   "v1": "Partner + Student",
+   "v2": "Partner + Student"
+  },
+  {
+   "kind": "two_way",
+   "seed": 1017,
+   "want": "App + Dairy",
+   "v1": "Kochi",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "two_way",
+   "seed": 1018,
+   "want": "Cash + New",
+   "v1": "Cash + New",
+   "v2": "Bareilly + Returning | Cash + New"
+  },
+  {
+   "kind": "two_way",
+   "seed": 1019,
+   "want": "Cash + New",
+   "v1": "Cash + New",
+   "v2": "Cash + New"
+  },
+  {
+   "kind": "two_way",
+   "seed": 1020,
+   "want": "East + Partner",
+   "v1": "East + Partner",
+   "v2": "East + Partner"
+  },
+  {
+   "kind": "three_way",
+   "seed": 1001,
+   "want": "Family + North + Partner",
+   "v1": "South",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "three_way",
+   "seed": 1002,
+   "want": "Cash + Checkup + Returning",
+   "v1": "Install + Noida + Returning",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "three_way",
+   "seed": 1003,
+   "want": "Card + Checkup + Returning",
+   "v1": "Card + Checkup + Returning",
+   "v2": "Card + Checkup + Returning"
+  },
+  {
+   "kind": "three_way",
+   "seed": 1004,
+   "want": "Basic + Referral + South",
+   "v1": "Basic + Referral",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "three_way",
+   "seed": 1005,
+   "want": "Bakery + Phone + Pune",
+   "v1": "Bakery + Kochi",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "three_way",
+   "seed": 1006,
+   "want": "East + Partner + Student",
+   "v1": "Basic",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "three_way",
+   "seed": 1007,
+   "want": "App + Bakery + Jaipur",
+   "v1": "Bakery + Indore",
+   "v2": "App + Bakery + Jaipur"
+  },
+  {
+   "kind": "three_way",
+   "seed": 1008,
+   "want": "Bakery + Phone + Pune",
+   "v1": "Phone",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "three_way",
+   "seed": 1009,
+   "want": "Dairy + Kochi + Store",
+   "v1": "Store",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "three_way",
+   "seed": 1010,
+   "want": "Family + North + Search",
+   "v1": "Search",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "three_way",
+   "seed": 1011,
+   "want": "Drinks + Pune + Store",
+   "v1": "Pune",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "three_way",
+   "seed": 1012,
+   "want": "Basic + North + Partner",
+   "v1": "South",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "three_way",
+   "seed": 1013,
+   "want": "Drinks + Kochi + Phone",
+   "v1": "Snacks",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "three_way",
+   "seed": 1014,
+   "want": "East + Partner + Plus",
+   "v1": "Search",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "three_way",
+   "seed": 1015,
+   "want": "Basic + Partner + South",
+   "v1": "Student",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "three_way",
+   "seed": 1016,
+   "want": "Referral + South + Student",
+   "v1": "Family + Referral",
+   "v2": "Referral + South + Student"
+  },
+  {
+   "kind": "three_way",
+   "seed": 1017,
+   "want": "East + Family + Partner",
+   "v1": "East + Family + Partner",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "three_way",
+   "seed": 1018,
+   "want": "Meerut + New + Repair",
+   "v1": "Meerut + Repair",
+   "v2": "Meerut + New + Repair"
+  },
+  {
+   "kind": "three_way",
+   "seed": 1019,
+   "want": "Install + New + UPI",
+   "v1": "Checkup + Lucknow + Returning",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "three_way",
+   "seed": 1020,
+   "want": "Bakery + Indore + Store",
+   "v1": "Delhi + Phone",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "messy",
+   "seed": 1001,
+   "want": "Cash + Returning",
+   "v1": "Cash",
+   "v2": "Cash + Returning"
+  },
+  {
+   "kind": "messy",
+   "seed": 1002,
+   "want": "App + Kochi",
+   "v1": "App + Kochi",
+   "v2": "App + Kochi"
+  },
+  {
+   "kind": "messy",
+   "seed": 1003,
+   "want": "Family + Partner",
+   "v1": "Family + Partner",
+   "v2": "Family + Partner"
+  },
+  {
+   "kind": "messy",
+   "seed": 1004,
+   "want": "App + Delhi",
+   "v1": "Bakery + Store",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "messy",
+   "seed": 1005,
+   "want": "Card + New",
+   "v1": "Card + New",
+   "v2": "Card + New"
+  },
+  {
+   "kind": "messy",
+   "seed": 1006,
+   "want": "Card + Returning",
+   "v1": "Repair",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "messy",
+   "seed": 1007,
+   "want": "Snacks + Store",
+   "v1": "Dairy",
+   "v2": "Bakery + Kochi"
+  },
+  {
+   "kind": "messy",
+   "seed": 1008,
+   "want": "Partner + Student",
+   "v1": "Partner + Student",
+   "v2": "Partner + Student"
+  },
+  {
+   "kind": "messy",
+   "seed": 1009,
+   "want": "New + Repair",
+   "v1": "New + Repair",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "messy",
+   "seed": 1010,
+   "want": "Student + West",
+   "v1": "Basic + Referral",
+   "v2": "Student + West"
+  },
+  {
+   "kind": "messy",
+   "seed": 1011,
+   "want": "Checkup + Returning",
+   "v1": "Checkup",
+   "v2": "Checkup + Returning"
+  },
+  {
+   "kind": "messy",
+   "seed": 1012,
+   "want": "App + Dairy",
+   "v1": "App + Dairy",
+   "v2": "App + Dairy"
+  },
+  {
+   "kind": "messy",
+   "seed": 1013,
+   "want": "App + Delhi",
+   "v1": "App",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "messy",
+   "seed": 1014,
+   "want": "Bakery + Delhi",
+   "v1": "Pune",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "messy",
+   "seed": 1015,
+   "want": "Meerut + Repair",
+   "v1": "UPI",
+   "v2": "Meerut + Repair"
+  },
+  {
+   "kind": "messy",
+   "seed": 1016,
+   "want": "Card + Returning",
+   "v1": "Card",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "messy",
+   "seed": 1017,
+   "want": "Family + Search",
+   "v1": "North + Student",
+   "v2": "Family + Search"
+  },
+  {
+   "kind": "messy",
+   "seed": 1018,
+   "want": "Family + Search",
+   "v1": "Family + North + Search",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "messy",
+   "seed": 1019,
+   "want": "Returning + UPI",
+   "v1": "Returning + UPI",
+   "v2": "Returning + UPI"
+  },
+  {
+   "kind": "messy",
+   "seed": 1020,
+   "want": "Dairy + Phone",
+   "v1": "Dairy + Phone",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "hidden",
+   "seed": 1001,
+   "want": "Bareilly",
+   "v1": "Bareilly",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "hidden",
+   "seed": 1002,
+   "want": "New",
+   "v1": "New",
+   "v2": "Returning"
+  },
+  {
+   "kind": "hidden",
+   "seed": 1003,
+   "want": "Card",
+   "v1": "Card",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "hidden",
+   "seed": 1004,
+   "want": "Meerut",
+   "v1": "Cash",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "hidden",
+   "seed": 1005,
+   "want": "UPI",
+   "v1": "UPI",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "hidden",
+   "seed": 1006,
+   "want": "Dairy",
+   "v1": "Dairy",
+   "v2": "Dairy"
+  },
+  {
+   "kind": "hidden",
+   "seed": 1007,
+   "want": "Partner",
+   "v1": "Partner",
+   "v2": "Partner"
+  },
+  {
+   "kind": "hidden",
+   "seed": 1008,
+   "want": "Partner",
+   "v1": "Partner",
+   "v2": "Partner"
+  },
+  {
+   "kind": "hidden",
+   "seed": 1009,
+   "want": "Install",
+   "v1": "Install",
+   "v2": "Install"
+  },
+  {
+   "kind": "hidden",
+   "seed": 1010,
+   "want": "Card",
+   "v1": "Card",
+   "v2": "Card"
+  },
+  {
+   "kind": "hidden",
+   "seed": 1011,
+   "want": "North",
+   "v1": "Student",
+   "v2": "North"
+  },
+  {
+   "kind": "hidden",
+   "seed": 1012,
+   "want": "Checkup",
+   "v1": "Install",
+   "v2": "Checkup"
+  },
+  {
+   "kind": "hidden",
+   "seed": 1013,
+   "want": "Partner",
+   "v1": "Partner",
+   "v2": "Partner"
+  },
+  {
+   "kind": "hidden",
+   "seed": 1014,
+   "want": "Store",
+   "v1": "Store",
+   "v2": "Store"
+  },
+  {
+   "kind": "hidden",
+   "seed": 1015,
+   "want": "New",
+   "v1": "New",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "hidden",
+   "seed": 1016,
+   "want": "Indore",
+   "v1": "Indore",
+   "v2": "Indore"
+  },
+  {
+   "kind": "hidden",
+   "seed": 1017,
+   "want": "South",
+   "v1": "South",
+   "v2": "Partner + Plus + West | South"
+  },
+  {
+   "kind": "hidden",
+   "seed": 1018,
+   "want": "South",
+   "v1": "South",
+   "v2": "South"
+  },
+  {
+   "kind": "hidden",
+   "seed": 1019,
+   "want": "South",
+   "v1": "South",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "hidden",
+   "seed": 1020,
+   "want": "Snacks",
+   "v1": "Snacks",
+   "v2": "Snacks"
+  },
+  {
+   "kind": "two_causes",
+   "seed": 1001,
+   "want": "Partner | Referral",
+   "v1": "no single cause",
+   "v2": "Search"
+  },
+  {
+   "kind": "two_causes",
+   "seed": 1002,
+   "want": "Dairy | Pune",
+   "v1": "Dairy",
+   "v2": "Dairy | Pune"
+  },
+  {
+   "kind": "two_causes",
+   "seed": 1003,
+   "want": "New | Returning",
+   "v1": "no single cause",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "two_causes",
+   "seed": 1004,
+   "want": "Dairy | Snacks",
+   "v1": "Dairy",
+   "v2": "Dairy | Kochi + Snacks + Store"
+  },
+  {
+   "kind": "two_causes",
+   "seed": 1005,
+   "want": "New | Returning",
+   "v1": "no single cause",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "two_causes",
+   "seed": 1006,
+   "want": "Referral | Search",
+   "v1": "Family + Partner",
+   "v2": "Partner"
+  },
+  {
+   "kind": "two_causes",
+   "seed": 1007,
+   "want": "Snacks | Store",
+   "v1": "no single cause",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "two_causes",
+   "seed": 1008,
+   "want": "Jaipur | Store",
+   "v1": "Store",
+   "v2": "Jaipur | Store"
+  },
+  {
+   "kind": "two_causes",
+   "seed": 1009,
+   "want": "Dairy | Jaipur",
+   "v1": "Dairy",
+   "v2": "Dairy | Jaipur"
+  },
+  {
+   "kind": "two_causes",
+   "seed": 1010,
+   "want": "Drinks | Indore",
+   "v1": "Drinks",
+   "v2": "Drinks | Indore"
+  },
+  {
+   "kind": "two_causes",
+   "seed": 1011,
+   "want": "Dairy | Drinks",
+   "v1": "Drinks",
+   "v2": "Dairy | Drinks"
+  },
+  {
+   "kind": "two_causes",
+   "seed": 1012,
+   "want": "Bakery | Kochi",
+   "v1": "Bakery",
+   "v2": "Snacks"
+  },
+  {
+   "kind": "two_causes",
+   "seed": 1013,
+   "want": "Delhi | Jaipur",
+   "v1": "Delhi",
+   "v2": "Delhi | Jaipur"
+  },
+  {
+   "kind": "two_causes",
+   "seed": 1014,
+   "want": "Family | Referral",
+   "v1": "Referral",
+   "v2": "Family + Partner | Referral"
+  },
+  {
+   "kind": "two_causes",
+   "seed": 1015,
+   "want": "East | West",
+   "v1": "West",
+   "v2": "South"
+  },
+  {
+   "kind": "two_causes",
+   "seed": 1016,
+   "want": "New | Returning",
+   "v1": "no single cause",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "two_causes",
+   "seed": 1017,
+   "want": "South | West",
+   "v1": "no single cause",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "two_causes",
+   "seed": 1018,
+   "want": "App | Jaipur",
+   "v1": "Jaipur",
+   "v2": "App | Jaipur"
+  },
+  {
+   "kind": "two_causes",
+   "seed": 1019,
+   "want": "Checkup | Repair",
+   "v1": "Agra + Install",
+   "v2": "Install"
+  },
+  {
+   "kind": "two_causes",
+   "seed": 1020,
+   "want": "Jaipur | Store",
+   "v1": "no single cause",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "everyone",
+   "seed": 1001,
+   "want": "no single cause",
+   "v1": "no single cause",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "everyone",
+   "seed": 1002,
+   "want": "no single cause",
+   "v1": "no single cause",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "everyone",
+   "seed": 1003,
+   "want": "no single cause",
+   "v1": "no single cause",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "everyone",
+   "seed": 1004,
+   "want": "no single cause",
+   "v1": "no single cause",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "everyone",
+   "seed": 1005,
+   "want": "no single cause",
+   "v1": "no single cause",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "everyone",
+   "seed": 1006,
+   "want": "no single cause",
+   "v1": "no single cause",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "everyone",
+   "seed": 1007,
+   "want": "no single cause",
+   "v1": "no single cause",
+   "v2": "Indore + Store"
+  },
+  {
+   "kind": "everyone",
+   "seed": 1008,
+   "want": "no single cause",
+   "v1": "no single cause",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "everyone",
+   "seed": 1009,
+   "want": "no single cause",
+   "v1": "no single cause",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "everyone",
+   "seed": 1010,
+   "want": "no single cause",
+   "v1": "no single cause",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "everyone",
+   "seed": 1011,
+   "want": "no single cause",
+   "v1": "Search",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "everyone",
+   "seed": 1012,
+   "want": "no single cause",
+   "v1": "no single cause",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "everyone",
+   "seed": 1013,
+   "want": "no single cause",
+   "v1": "no single cause",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "everyone",
+   "seed": 1014,
+   "want": "no single cause",
+   "v1": "no single cause",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "everyone",
+   "seed": 1015,
+   "want": "no single cause",
+   "v1": "no single cause",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "everyone",
+   "seed": 1016,
+   "want": "no single cause",
+   "v1": "no single cause",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "everyone",
+   "seed": 1017,
+   "want": "no single cause",
+   "v1": "Store",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "everyone",
+   "seed": 1018,
+   "want": "no single cause",
+   "v1": "no single cause",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "everyone",
+   "seed": 1019,
+   "want": "no single cause",
+   "v1": "no single cause",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "everyone",
+   "seed": 1020,
+   "want": "no single cause",
+   "v1": "no single cause",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "nothing",
+   "seed": 1001,
+   "want": "no single cause",
+   "v1": "Bakery + Kochi",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "nothing",
+   "seed": 1002,
+   "want": "no single cause",
+   "v1": "Agra + Cash + Checkup",
+   "v2": "Agra + Cash + Checkup"
+  },
+  {
+   "kind": "nothing",
+   "seed": 1003,
+   "want": "no single cause",
+   "v1": "Family",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "nothing",
+   "seed": 1004,
+   "want": "no single cause",
+   "v1": "Agra",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "nothing",
+   "seed": 1005,
+   "want": "no single cause",
+   "v1": "Cash + Checkup",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "nothing",
+   "seed": 1006,
+   "want": "no single cause",
+   "v1": "Referral + South + Student",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "nothing",
+   "seed": 1007,
+   "want": "no single cause",
+   "v1": "Delhi + Drinks",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "nothing",
+   "seed": 1008,
+   "want": "no single cause",
+   "v1": "Family",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "nothing",
+   "seed": 1009,
+   "want": "no single cause",
+   "v1": "Search + South",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "nothing",
+   "seed": 1010,
+   "want": "no single cause",
+   "v1": "Repair",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "nothing",
+   "seed": 1011,
+   "want": "no single cause",
+   "v1": "Lucknow + Repair",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "nothing",
+   "seed": 1012,
+   "want": "no single cause",
+   "v1": "Plus + Referral",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "nothing",
+   "seed": 1013,
+   "want": "no single cause",
+   "v1": "Agra + Cash",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "nothing",
+   "seed": 1014,
+   "want": "no single cause",
+   "v1": "Kanpur + Repair",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "nothing",
+   "seed": 1015,
+   "want": "no single cause",
+   "v1": "Card + Checkup",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "nothing",
+   "seed": 1016,
+   "want": "no single cause",
+   "v1": "Card + Meerut",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "nothing",
+   "seed": 1017,
+   "want": "no single cause",
+   "v1": "Repair + UPI",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "nothing",
+   "seed": 1018,
+   "want": "no single cause",
+   "v1": "Agra + Checkup + New",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "nothing",
+   "seed": 1019,
+   "want": "no single cause",
+   "v1": "Bakery",
+   "v2": "no single cause"
+  },
+  {
+   "kind": "nothing",
+   "seed": 1020,
+   "want": "no single cause",
+   "v1": "New + Repair + UPI",
+   "v2": "Checkup + New + UPI"
+  }
+ ]
+}

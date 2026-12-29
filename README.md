@@ -15,6 +15,8 @@ Seven tools that solve everyday data problems, plus a Databricks job that turns 
 | ETL pipeline generator | Turns plain English into a PySpark job and an Airflow schedule | [Open](https://me.abhishekchauhan.workers.dev/lab#etl) |
 | News to post | Turns current headlines into an Instagram image and caption | [Open](https://me.abhishekchauhan.workers.dev/lab#social) |
 
+**Case study:** [how wrong answers fell from 79 to 20 in 200 test files](https://me.abhishekchauhan.workers.dev/case-study)
+
 ## How it works
 
 ```mermaid

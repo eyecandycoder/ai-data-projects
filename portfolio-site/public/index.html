@@ -150,6 +150,11 @@ h1 .c{display:inline-block;transition:transform .9s cubic-bezier(.2,.9,.2,1),opa
 pre{margin:0;padding:20px;overflow-x:auto;min-height:500px;font:14px/1.65 "JetBrains Mono",ui-monospace,Menlo,monospace;color:#dfe6ff}
 pre i{font-style:normal;color:#3fe6ff}pre s{text-decoration:none;color:#8f9bd0}
 
+.sb{display:flex;gap:2px;border-radius:6px;overflow:hidden;min-height:38px}.sb i{font-style:normal;display:grid;place-items:center;min-width:3px;font-weight:600;font-size:15px;color:#050818}.right{background:#3fe6ff}.unsure{background:#5c69ad}.wrong{background:#ff5cb1}.sb .unsure{color:#fff}
+.score{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:14px 18px;align-items:center;margin:28px 0 0}.key{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px;margin-top:18px!important;max-width:none}.key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px}
+.two-btn{display:flex;flex-wrap:wrap;gap:10px}
+#load .skip{pointer-events:auto;place-self:start end;margin:calc(20px + env(safe-area-inset-top,0px)) max(5vw,16px) 0 0;color:#fff;line-height:44px;text-underline-offset:5px;z-index:2}
+.loading #load .skip{visibility:visible}.loading nav{pointer-events:none}
 /* contact */
 main #contact{background:linear-gradient(#050818,#05081800 45%);min-height:86svh;display:grid;align-content:center}#contact .in{width:100%}
 #contact h2{font-size:clamp(38px,6vw,78px);max-width:13ch}
@@ -196,7 +201,7 @@ dd p{font-size:17px;margin-top:6px}
   <div class="dots" id="dots" aria-label="Story steps"></div>
   <p class="hint" id="hint">Scroll</p>
   <div id="flash"></div>
-  <div id="load" role="status"><svg id="ring" viewBox="0 0 400 400" fill="none" aria-hidden="true"><defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3fe6ff"/><stop offset=".6" stop-color="#8f80ff"/><stop offset="1" stop-color="#ff3fa4"/></linearGradient><mask id="rm"><circle id="arc" cx="200" cy="200" r="182" stroke="#fff" stroke-width="24" stroke-dasharray="1143.5" stroke-dashoffset="1143.5" transform="rotate(-90 200 200)"/></mask></defs><circle cx="200" cy="200" r="182" stroke="#252f66" stroke-width="12" stroke-dasharray="3 8.912"/><circle cx="200" cy="200" r="182" stroke="url(#rg)" stroke-width="16" stroke-dasharray="3 8.912" mask="url(#rm)"/><g class="cw"><path d="M200 2a198 198 0 0 1 171 99M200 398a198 198 0 0 1-171-99" stroke="#8f80ff" stroke-width="1.5"/><circle cx="200" cy="2" r="4" fill="#3fe6ff"/></g><g class="ccw"><path d="M200 36a164 164 0 0 1 142 82M58 282a164 164 0 0 1-22-82" stroke="#3fe6ff" stroke-width="1.5" opacity=".7"/><circle cx="36" cy="200" r="3.5" fill="#ff3fa4"/></g></svg><div class="txt"><b><span id="pc" style="display:inline;font:inherit;color:inherit">0</span><small>%</small></b><span id="say" aria-hidden="true">Collecting records</span></div></div>
+  <div id="load" role="status"><a class="skip" href="#projects">Skip to projects</a><svg id="ring" viewBox="0 0 400 400" fill="none" aria-hidden="true"><defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3fe6ff"/><stop offset=".6" stop-color="#8f80ff"/><stop offset="1" stop-color="#ff3fa4"/></linearGradient><mask id="rm"><circle id="arc" cx="200" cy="200" r="182" stroke="#fff" stroke-width="24" stroke-dasharray="1143.5" stroke-dashoffset="1143.5" transform="rotate(-90 200 200)"/></mask></defs><circle cx="200" cy="200" r="182" stroke="#252f66" stroke-width="12" stroke-dasharray="3 8.912"/><circle cx="200" cy="200" r="182" stroke="url(#rg)" stroke-width="16" stroke-dasharray="3 8.912" mask="url(#rm)"/><g class="cw"><path d="M200 2a198 198 0 0 1 171 99M200 398a198 198 0 0 1-171-99" stroke="#8f80ff" stroke-width="1.5"/><circle cx="200" cy="2" r="4" fill="#3fe6ff"/></g><g class="ccw"><path d="M200 36a164 164 0 0 1 142 82M58 282a164 164 0 0 1-22-82" stroke="#3fe6ff" stroke-width="1.5" opacity=".7"/><circle cx="36" cy="200" r="3.5" fill="#ff3fa4"/></g></svg><div class="txt"><b><span id="pc" style="display:inline;font:inherit;color:inherit">0</span><small>%</small></b><span id="say" aria-hidden="true">Collecting records</span></div></div>
 </div></header>
 <div class="mq" aria-hidden="true"><div id="mq"></div></div>
 
@@ -213,7 +218,7 @@ dd p{font-size:17px;margin-top:6px}
     <div class="box"><div>Search: <b>when do I get my deposit back</b></div><div class="mix"><label for="blend">Keyword</label><input type="range" id="blend" min="0" max="100" value="50" aria-label="Blend from keyword to meaning"><span>Meaning</span></div><div id="hits"></div></div>
   </article>
   <article class="pj" id="agents">
-    <div><span class="pic" data-art="agents"></span><h3>Agent orchestration system</h3><p><b>Real use: finding out why sales changed.</b> Upload a CSV and the agents clean it, test every column side by side, drill into the biggest cause and write it up. A checker rejects any number that is not in the data.</p><p>Run it and follow the hand-offs.</p><p><a class="btn mag" href="/lab#agents">Open the sales investigator</a></p></div>
+    <div><span class="pic" data-art="agents"></span><h3>Agent orchestration system</h3><p><b>Real use: finding out why sales changed.</b> Upload a CSV and the agents clean it, test every column side by side, find which groups moved more than normal and write it up. A checker rejects any number that is not in the data.</p><p>Run it and follow the hand-offs.</p><p class="two-btn"><a class="btn mag" href="/lab#agents">Open the sales investigator</a> <a class="btn alt mag" href="/case-study">Read the case study</a></p></div>
     <div class="box"><div class="team" id="team"></div><button class="go" id="run">Run the agents</button><p class="out" id="aout" aria-live="polite"></p></div>
   </article>
   </div>
@@ -221,9 +226,14 @@ dd p{font-size:17px;margin-top:6px}
     <a class="card" href="/lab#quality"><span data-art="quality"></span><div><h3>AI data quality agent</h3><p>Finds duplicates, misspelt values and impossible numbers in a CSV, then writes the rules that stop them next time.</p><b>Open it live</b></div></a>
     <a class="card" href="/lab#model"><span data-art="model"></span><div><h3>LLM data model generator</h3><p>Turns one messy sheet, or a description of a business, into fact and dimension tables with the SQL to build them.</p><b>Open it live</b></div></a>
     <a class="card" href="/lab#etl"><span data-art="etl"></span><div><h3>AI ETL pipeline generator</h3><p>Say what the data needs in plain words. It test-runs the steps on your rows and writes the PySpark job and Airflow schedule.</p><b>Open it live</b></div></a>
-    <a class="card" href="/lab#social"><span data-art="social"></span><div><h3>News to Instagram agent</h3><p>Finds the latest stories, writes the caption and designs the post. A Databricks job runs it on a schedule and publishes.</p><b>Open it live</b></div></a>
+    <a class="card" href="/lab#social"><span data-art="social"></span><div><h3>News to Instagram agent</h3><p>Finds the latest stories, writes the caption and designs the post. A Databricks job is written to run it on a schedule; it has not gone live yet.</p><b>Open it live</b></div></a>
   </div>
   <p style="margin-top:28px;font-size:15px">These previews are simplified. The full versions run for real, on sample data or your own files.</p>
+</div></section>
+
+<section class="band" id="proof"><div class="in two">
+  <div><h2>Tested on 200 files, mistakes included</h2><p>I planted the cause of a sales change in 200 made-up files and checked what my sales investigator said. The first version blamed the wrong thing in 79 of them. After a rebuild, that fell to 20.</p><p><a class="btn mag" href="/case-study">Read the case study</a></p></div>
+  <div><div class="score"><span>First version</span><span class="sb"><i class="right" style="flex:113">113</i><i class="unsure" style="flex:8"></i><i class="wrong" style="flex:79">79</i></span><span>Rebuilt</span><span class="sb"><i class="right" style="flex:126">126</i><i class="unsure" style="flex:54">54</i><i class="wrong" style="flex:20">20</i></span></div><p class="key"><span><i class="right"></i>Exactly right</span><span><i class="unsure"></i>Said it was not sure</span><span><i class="wrong"></i>Named the wrong cause</span></p></div>
 </div></section>
 
 <section class="band" id="work"><div class="in">
@@ -293,6 +303,7 @@ let fresh=root.classList.contains('loading');if(fresh&&!art){fresh=false;root.cl
 let ready=false,t0=0;const fonts=Promise.race([document.fonts?.load('500 40px "Chakra Petch"').catch(()=>{}),new Promise(k=>setTimeout(k,1800))]).then(()=>{art?.initials('AC','500 230px "Chakra Petch",sans-serif');ready=true});
 if(fresh){root.classList.add('loading');intro=0}else burst=1;
 const skip=()=>{if(intro!==null){intro=null;root.classList.remove('loading')}};['wheel','touchmove','keydown','pointerdown'].forEach(e=>addEventListener(e,skip,{passive:true,once:true}));
+{const k=document.querySelector('#load .skip');['pointerdown','keydown'].forEach(e=>k.addEventListener(e,v=>{if(v.key!=='Tab')v.stopPropagation()}));k.addEventListener('click',()=>skip())}
 
 /* ---- one loop for everything that follows the scroll ---- */
 const navs=[...document.querySelectorAll('nav a')],secs=navs.map(a=>document.querySelector(a.getAttribute('href'))),cards=[...document.querySelectorAll('.stackp .pj')],nav=document.querySelector('nav');let ly=scrollY,step=-1,active=-1;
