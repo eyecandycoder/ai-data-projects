@@ -210,15 +210,15 @@ dd p{font-size:17px;margin-top:6px}
   <h2>Seven projects that solve real problems</h2>
   <div class="stackp">
   <article class="pj" id="gateway">
-    <div><span class="pic" data-art="gateway"></span><h3>LLM gateway with fallback routing</h3><p><b>Real use: a support inbox that survives AI outages.</b> The gateway hides card, phone and ID numbers before anything leaves, then sorts the message and drafts a reply. If a provider is down or too slow, the next one takes over.</p><p>Take a model offline and send a request.</p><p><a class="btn mag" href="/lab#gateway">Open the support inbox</a></p></div>
+    <div><span class="pic" data-art="gateway"></span><h3>LLM gateway with fallback routing</h3><p><b>Real use: a support inbox that survives AI outages.</b> The gateway hides card, phone and ID numbers before anything leaves, then sorts the message and drafts a reply. If a provider is down or too slow, the next one takes over.</p><p>Take a model offline and send a request.</p><p class="two-btn"><a class="btn mag" href="/lab#gateway">Open the support inbox</a> <a class="btn alt mag" href="https://github.com/eyecandycoder/ai-data-projects/blob/main/portfolio-site/src/worker.js" target="_blank" rel="noopener">View code</a></p></div>
     <div class="box"><div id="models"></div><p class="out" id="gout" aria-live="polite"></p><button class="go" id="send">Send request</button></div>
   </article>
   <article class="pj" id="rag">
-    <div><span class="pic" data-art="rag"></span><h3>RAG pipeline with hybrid search</h3><p><b>Real use: knowing what you are signing.</b> Upload a rent agreement or policy, ask about it and get the exact clause, plus a list of important points it never mentions. Keyword search catches exact terms and vector search catches meaning.</p><p>Move the slider to see the ranking change.</p><p><a class="btn mag" href="/lab#rag">Open the contract reader</a></p></div>
+    <div><span class="pic" data-art="rag"></span><h3>RAG pipeline with hybrid search</h3><p><b>Real use: knowing what you are signing.</b> Upload a rent agreement or policy, ask about it and get the exact clause, plus a list of important points it never mentions. Keyword search catches exact terms and vector search catches meaning.</p><p>Move the slider to see the ranking change.</p><p class="two-btn"><a class="btn mag" href="/lab#rag">Open the contract reader</a> <a class="btn alt mag" href="https://github.com/eyecandycoder/ai-data-projects/blob/main/portfolio-site/public/lab.html" target="_blank" rel="noopener">View code</a></p></div>
     <div class="box"><div>Search: <b>when do I get my deposit back</b></div><div class="mix"><label for="blend">Keyword</label><input type="range" id="blend" min="0" max="100" value="50" aria-label="Blend from keyword to meaning"><span>Meaning</span></div><div id="hits"></div></div>
   </article>
   <article class="pj" id="agents">
-    <div><span class="pic" data-art="agents"></span><h3>Agent orchestration system</h3><p><b>Real use: finding out why sales changed.</b> Upload a CSV and the agents clean it, test every column side by side, find which groups moved more than normal and write it up. A checker rejects any number that is not in the data.</p><p>Run it and follow the hand-offs.</p><p class="two-btn"><a class="btn mag" href="/lab#agents">Open the sales investigator</a> <a class="btn alt mag" href="/case-study">Read the case study</a></p></div>
+    <div><span class="pic" data-art="agents"></span><h3>Agent orchestration system</h3><p><b>Real use: finding out why sales changed.</b> Upload a CSV and the agents clean it, test every column side by side, find which groups moved more than normal and write it up. A checker rejects any number that is not in the data.</p><p>Run it and follow the hand-offs.</p><p class="two-btn"><a class="btn mag" href="/lab#agents">Open the sales investigator</a> <a class="btn alt mag" href="/case-study">Read the case study</a> <a class="btn alt mag" href="https://github.com/eyecandycoder/ai-data-projects/blob/main/portfolio-site/public/analysis.js" target="_blank" rel="noopener">View code</a></p></div>
     <div class="box"><div class="team" id="team"></div><button class="go" id="run">Run the agents</button><p class="out" id="aout" aria-live="polite"></p></div>
   </article>
   </div>
@@ -229,6 +229,7 @@ dd p{font-size:17px;margin-top:6px}
     <a class="card" href="/lab#social"><span data-art="social"></span><div><h3>News to Instagram agent</h3><p>Finds the latest stories, writes the caption and designs the post. A Databricks job is written to run it on a schedule; it has not gone live yet.</p><b>Open it live</b></div></a>
   </div>
   <p style="margin-top:28px;font-size:15px">These previews are simplified. The full versions run for real, on sample data or your own files.</p>
+  <p class="two-btn" style="margin-top:16px"><a class="btn alt mag" href="https://github.com/eyecandycoder/ai-data-projects" target="_blank" rel="noopener">View all the code on GitHub</a></p>
 </div></section>
 
 <section class="band" id="proof"><div class="in two">
